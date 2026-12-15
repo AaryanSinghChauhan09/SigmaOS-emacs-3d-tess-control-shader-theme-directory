@@ -15,18 +15,24 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-emacs-3d-tess-control-shader-theme-directory [--store PATH] <command>\n\
+const USAGE: &str =
+    "usage: sigmaos-emacs-3d-tess-control-shader-theme-directory [--store PATH] <command>\n\
          \n\
          commands:\n\
          \x20 register <key> <value>\n\
          \x20 unregister <key>\n\
          \x20 get <key>\n\
          \x20 list\n\
-         \x20 stats"
-    );
+         \x20 stats";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn store_path(args: &[String]) -> Result<(PathBuf, Vec<String>), ExitCode> {
@@ -63,7 +69,7 @@ fn store_path(args: &[String]) -> Result<(PathBuf, Vec<String>), ExitCode> {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let (path, rest) = match store_path(&args) {
         Ok(v) => v,
