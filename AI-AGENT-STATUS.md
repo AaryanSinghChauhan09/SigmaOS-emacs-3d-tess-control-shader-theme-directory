@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-emacs-3d-tess-control-shader-theme-directory
 - **Description:** Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)
-- **Implementation:** Rust crate — 2 source file(s), ~328 LOC
+- **Implementation:** Rust — 3 source file(s), ~338 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
