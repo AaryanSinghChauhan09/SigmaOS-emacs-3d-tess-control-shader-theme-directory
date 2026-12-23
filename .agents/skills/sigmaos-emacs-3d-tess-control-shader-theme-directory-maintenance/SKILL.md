@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-emacs-3d-tess-control-shader-theme-di
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-emacs-3d-tess-control-shader-theme-directory" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
